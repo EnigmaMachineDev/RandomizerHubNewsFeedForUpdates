@@ -1,6 +1,6 @@
 # Game Patch Notes Feed
 
-A news feed application to track patch notes and updates for games with randomizer tools in the Enigma Machine Randomizer Hub.
+A news feed application to track patch notes and updates for games covered by RandomizerTools.
 
 ## Features
 
@@ -58,7 +58,7 @@ A news feed application to track patch notes and updates for games with randomiz
 
 ## Integration with Randomizer Hub
 
-This application is designed to complement the Enigma Machine Randomizer Hub by helping you stay current with game updates that may affect your randomizer tools.
+This application is designed to complement RandomizerTools by helping you stay current with game updates that may affect your randomizer tools.
 
 ## Future Enhancements
 
